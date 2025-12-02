@@ -4,7 +4,7 @@
  */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "tanstack-start-on-cloudflare",
+  "name": "tanstack-trpc-on-cloudflare",
   "main": "./worker/index.ts",
   "compatibility_date": "2025-10-08",
   "compatibility_flags": ["nodejs_compat"],
